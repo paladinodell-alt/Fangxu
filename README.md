@@ -6,6 +6,14 @@
 
 方序是一款为 macOS 设计的原生刘海工具，将 AI 智能体状态、Token 用量和日常工作信息汇聚在屏幕顶部。平时安静收起，需要时抬眼即可查看。
 
+### 产品预览
+
+![方序四模块总览（原生界面，示例数据已标注）](https://github.com/paladinodell-alt/Fangxu/releases/download/v0.1.0-preview/01-overview.png)
+
+[▶ 观看 15 秒真实工作状态演示](https://github.com/paladinodell-alt/Fangxu/releases/download/v0.1.0-preview/fangxu-live-demo.mp4) · [查看全部六张功能介绍图](https://github.com/paladinodell-alt/Fangxu/releases/tag/v0.1.0-preview)
+
+宣传素材作为独立展示附件，示例读数已标注；不包含安装包。
+
 ### 你可以用方序做什么？
 
 - **实时工作状态**：按需接入 Codex、DeepSeek Harness 和 Antigravity，查看运行、工具执行及需要关注的状态。
